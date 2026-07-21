@@ -1,0 +1,14 @@
+{
+  "id": "@signalsandsorcery/livecode-generator",
+  "displayName": "Code",
+  "version": "1.0.0",
+  "description": "Live-coding pattern panel (Strudel/Tidal-inspired mini-notation, own implementation). One code document per scene: each named layer line (kick: s(\"bd*4\"), bass: d(\"0 ~ 0 <3 5>\")) becomes an engine track. Degree patterns resolve against the scene contract's chords at each beat — always in key, never off-chord. Drum patterns resolve to factory samples as per-voice tracks. Fully deterministic — no LLM.",
+  "generatorType": "midi",
+  "main": "index.js",
+  "minHostVersion": "1.0.0",
+  "builtIn": true,
+  "capabilities": {
+    "requiresLLM": false,
+    "requiresSurgeXT": true
+  }
+}
